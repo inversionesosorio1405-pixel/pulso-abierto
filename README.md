@@ -97,3 +97,12 @@ La aplicación se encuentra publicada en Vercel:
 Código fuente disponible en GitHub:
 
 https://github.com/inversionesosorio1405-pixel/pulso-abierto
+
+## Verificación final
+
+- **Pruebas ejecutadas:** `npm run test`. Resultado: 6 pruebas aprobadas.
+- **Build productivo:** `npm run build`. Compilación completada correctamente.
+- **Preview:** `npm run preview`. Versión productiva comprobada localmente.
+- **Despliegue:** realizado correctamente en Vercel.
+- **URL publicada:** https://pulso-abierto-theta.vercel.app/
+- **Fecha de verificación:** 10/12/2026.
