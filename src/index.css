@@ -1,0 +1,101 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f1f5f9;
+  color: #1e293b;
+  min-height: 100vh;
+  line-height: 1.6;
+}
+
+header {
+  background: #102a43;
+  color: white;
+  text-align: center;
+  padding: 35px 20px;
+}
+
+header h1 {
+  font-size: 2.2rem;
+  margin-bottom: 8px;
+}
+
+header p {
+  color: #dbeafe;
+}
+
+main {
+  width: 90%;
+  max-width: 1000px;
+  margin: 35px auto;
+}
+
+section {
+  background: white;
+  padding: 25px;
+  margin-bottom: 25px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+h2 {
+  color: #102a43;
+  margin-bottom: 12px;
+}
+
+footer {
+  background: #102a43;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  margin-top: 40px;
+}
+
+@media (max-width: 650px) {
+  main {
+    width: 94%;
+    margin: 20px auto;
+  }
+
+  section {
+    padding: 18px;
+  }
+
+  header h1 {
+    font-size: 1.8rem;
+  }
+}
+
+.formulario-consulta {
+  display: flex;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.campo-formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.mensaje-error {
+  color: #dc2626;
+  font-size: 0.85rem;
+}
+
+.formulario-consulta input,
+.formulario-consulta select,
+.formulario-consulta button {
+  padding: 9px;
+  border-radius: 6px;
+}
+
+.formulario-consulta button {
+  cursor: pointer;
+  margin-top: 25px;
+}
