@@ -8,7 +8,7 @@ interface RespuestaCoinGecko {
 }
 
 const API_URL =
-  '/api/api/v3/simple/price?ids=bitcoin,ethereum,solana&vs_currencies=';
+  'https://api.coingecko.com/api/v3/simple/price?ids=bitcoin,ethereum,solana&vs_currencies=';
 
 export async function obtenerCriptomonedas(
   moneda: string,
